@@ -1,0 +1,10 @@
+{
+  "users": [
+    {
+      "fullName": "muza khan",
+      "email": "mdmuzamil0311@gmail.com",
+      "id": "-RhftfAz1Xw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
